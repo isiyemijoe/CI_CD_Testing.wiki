@@ -1,0 +1,1 @@
+We will use Email and Password with google sign in to authenticate users
